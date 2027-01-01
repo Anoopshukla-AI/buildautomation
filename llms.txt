@@ -17,3 +17,11 @@
 - Technology: https://buildautomation.pages.dev/technology.html
 - Machine-readable offers: https://buildautomation.pages.dev/offers.json
 - Contact: an.oops@hotmail.com
+
+## Key pages
+- Free assessment (BAIP): https://buildautomation.pages.dev/platform.html
+- Pricing (India INR / international USD): https://buildautomation.pages.dev/pricing.html
+- Engineering proof (tested prototypes, labelled): https://buildautomation.pages.dev/proof.html
+- Trust centre: https://buildautomation.pages.dev/legal/security.html
+- Machine-readable offers: https://buildautomation.pages.dev/offers.json
+Positioning: Production AI Engineering & Managed Business Automation. When automation fails, we get paged before your customers do. Model: Audit. Build. Run.

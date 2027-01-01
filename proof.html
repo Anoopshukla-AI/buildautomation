@@ -1,0 +1,48 @@
+<!doctype html><html lang="en-IN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Engineering Proof — Lead Agent, CiteGuard, Failure Audits | Build Automation</title><meta name="description" content="Detailed demonstrations with problem, architecture, workflow, security, measured tests and limitations. Tested prototypes labelled honestly.">
+<link rel="canonical" href="https://buildautomation.pages.dev/proof.html">
+<meta property="og:title" content="Engineering Proof — Lead Agent, CiteGuard, Failure Audits | Build Automation"><meta property="og:description" content="Detailed demonstrations with problem, architecture, workflow, security, measured tests and limitations. Tested prototypes labelled honestly.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://buildautomation.pages.dev/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f0f10"><link rel="alternate" type="application/json" href="offers.json" title="Machine-readable offers">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080809'/%3E%3Ccircle cx='22' cy='22' r='6' fill='%23ff4438'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="logo" href="index.html">Build&nbsp;Automation<b>.</b></a>
+<nav aria-label="Main"><a href="services.html">Services</a><a href="platform.html">Assessment</a><a href="proof.html">Proof</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
+<a class="btn" href="platform.html">Free assessment</a></div></header>
+<main id="main">
+<div class="hero"><div class="wrap"><p class="eyebrow">Engineering proof</p>
+<h1 style="max-width:920px">Tested in the open.<br>Labelled honestly.</h1>
+<p class="lede">These are reference builds and tested prototypes — <b>not customer implementations</b>, and we label them that way. When client case studies exist and are verified, they will be named here.</p></div></div>
+<section><div class="wrap">
+<figure class="receipt reveal"><img src="assets/n8n-executions.jpg" alt="Actual n8n execution log from the Ep.02 test, 30 December 2026" loading="lazy"><figcaption><b>Actual n8n execution log — Ep.02, 30 Dec 2026.</b> Hardened workflow executions succeeding in 0.05–0.33s after fresh import. <a href="https://youtu.be/zhTxFdZ1mXE">Watch the teardown ↗</a></figcaption></figure>
+<article class="card reveal" style="margin-bottom:22px"><span class="no">TESTED PROTOTYPE · LIVE DEMO</span><h3 style="margin-top:14px">Lead Agent</h3>
+<p class="muted"><b>Problem.</b> SMB leads arrive on WhatsApp/CRM after hours and go cold before a human replies.</p><p class="muted"><b>Architecture.</b> n8n orchestration + bounded LLM drafting; deterministic routing and record-keeping; human approval gate before customer-facing sends.</p>
+<p class="muted"><b>Workflow.</b> Lead in → qualify → draft reply → human approves → send → CRM update with audit log.</p><p class="muted"><b>Integrations.</b> WhatsApp, CRM/sheets, LLM API (BYOK).</p>
+<p class="muted"><b>Security.</b> Approval gates, least-privilege keys, no auto-send on low confidence, full action log.</p><p class="muted"><b>Measured tests.</b> 57/57 automated tests passed.</p>
+<p class="muted"><b>Limitations.</b> Demo data only; production use needs client CRM/WhatsApp verification and message-template approval.</p><p><a href="https://lead-agent-seven-khaki.vercel.app/">Open live demo ↗</a></p></article><article class="card reveal" style="margin-bottom:22px"><span class="no">TESTED PROTOTYPE · LIVE DEMO</span><h3 style="margin-top:14px">CiteGuard AI</h3>
+<p class="muted"><b>Problem.</b> RFP and security-questionnaire answers get invented by generic AI, creating compliance risk.</p><p class="muted"><b>Architecture.</b> RAG over approved source documents; every answer carries citations; refusal when sources don't cover the question.</p>
+<p class="muted"><b>Workflow.</b> Question in → retrieve → cited draft → human review → export.</p><p class="muted"><b>Integrations.</b> Document store, LLM API (BYOK).</p>
+<p class="muted"><b>Security.</b> Source-bound answers, citation requirement, no training on client documents.</p><p class="muted"><b>Measured tests.</b> 9/9 tests passed.</p>
+<p class="muted"><b>Limitations.</b> Quality depends on source-document completeness; not a substitute for legal review.</p><p><a href="https://rfp-agent-smoky.vercel.app/">Open live demo ↗</a></p></article><article class="card reveal" style="margin-bottom:22px"><span class="no">TESTED PROTOTYPE</span><h3 style="margin-top:14px">IT Operations Assistant</h3>
+<p class="muted"><b>Problem.</b> IT/ops requests need consistent, checkable agent behaviour before any autonomy.</p><p class="muted"><b>Architecture.</b> Eval-gated agent: golden eval suite runs before launch and on every change; bounded tools only.</p>
+<p class="muted"><b>Workflow.</b> Request → classify → approved tool action → log → escalate when uncertain.</p><p class="muted"><b>Integrations.</b> Ticketing/ops tools per deployment.</p>
+<p class="muted"><b>Security.</b> Tool allow-list, eval gate, escalation path, audit log.</p><p class="muted"><b>Measured tests.</b> 25/25 eval cases passed.</p>
+<p class="muted"><b>Limitations.</b> Eval coverage is finite; new request types need new cases before autonomy expands.</p></article><article class="card reveal" style="margin-bottom:22px"><span class="no">PUBLIC TEARDOWN SERIES</span><h3 style="margin-top:14px">Production Failure Audits</h3>
+<p class="muted"><b>Problem.</b> Production automations fail in repeatable ways: duplicate webhooks, injection, bad signatures, silent retries.</p><p class="muted"><b>Architecture.</b> Fresh-import test harness on local n8n; hardened workflow with idempotency guard, signature check, injection refusal.</p>
+<p class="muted"><b>Workflow.</b> Import → replay attack/failure cases → measure → publish teardown.</p><p class="muted"><b>Integrations.</b> n8n (self-hosted test), webhook providers simulated.</p>
+<p class="muted"><b>Security.</b> HMAC signature verification, idempotency keys, input validation.</p><p class="muted"><b>Measured tests.</b> Ep.02: 10/10 — 1 charge, 0 duplicates, injection refused, bad signature rejected.</p>
+<p class="muted"><b>Limitations.</b> Test environment, not a customer production system; numbers are from the stated test.</p><p><a href="https://youtu.be/zhTxFdZ1mXE">Open live demo ↗</a></p></article>
+<div class="procurement"><p><b>Want this standard on your workflows?</b> Start with the free assessment, then the 10-day audit.</p>
+<span class="cta"><a class="btn" href="platform.html">Free assessment</a><a class="btn ghost" href="pricing.html">See pricing</a></span></div>
+</div></section></main>
+<footer><div class="wrap foot"><div><a class="logo" href="index.html">Build&nbsp;Automation<b>.</b></a>
+<p>Production AI engineering &amp; managed business automation.<br>HQ: Hardoi, Uttar Pradesh, India.<br>Serving India and remote clients.</p>
+<p>Build Intelligence. Automate Everything.</p></div>
+<div><h4>Services</h4><a href="services/workflow-automation.html">Workflow automation</a><a href="services/ai-agents.html">AI agents</a><a href="services/ai-consulting.html">AI audit &amp; consulting</a><a href="platform.html">Free assessment (BAIP)</a></div>
+<div><h4>Company</h4><a href="proof.html">Engineering proof</a><a href="pricing.html">Pricing</a><a href="technology.html">Technology</a><a href="book.html">Book audit</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="legal/privacy.html">Privacy</a><a href="legal/terms.html">Terms</a><a href="legal/refund.html">Refund</a><a href="legal/ai-disclosure.html">AI disclosure</a><a href="legal/security.html">Trust centre</a></div></div>
+<div class="wrap"><p>© <span data-year></span> Build Automation · Founded by Anoop Shukla · Hardoi, UP · Prices exclude third-party/API costs unless stated. Estimates are labelled as estimates; measured results are labelled with their test.</p></div></footer>
+<div class="mobilebar" id="mobilebar"><a class="btn" href="platform.html">Free AI assessment</a></div>
+<script src="app.js" defer></script></body></html>
