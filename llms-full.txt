@@ -1,0 +1,22 @@
+# Build Automation
+> Production AI engineering & managed automation studio. HQ Hardoi, Uttar Pradesh, India. Founded by Anoop Shukla. Tagline: Build Intelligence. Automate Everything.
+
+## Offers
+- 10-Day AI Opportunity Audit: ₹45,000 / $1,500 / £1,200 / AED 5,500, 100% credited to build. https://buildautomation.pages.dev/book.html
+- Core Build: Starter ₹1,00,000/$2,800; Business ₹2,75,000/$7,500; Agent ₹4,50,000/$12,000
+- Managed SLA: ₹25K/$499, ₹60K/$1,499, ₹1.5L/$3,999 per month, 1-business-day break-fix
+- Engagement: B2B only — discovery call, fixed-scope audit, statement of work, staged milestone payments, client-owned cloud/accounts/keys.
+
+## Proof (reference builds, measured)
+- IT Operations Assistant: 25/25 eval cases. Lead Agent: 57/57 tests. Production Failure Audit Ep.02: 10/10 fresh-import test.
+- No named paying clients claimed yet.
+
+## Pages
+- Services: https://buildautomation.pages.dev/services.html
+- ROI estimator: https://buildautomation.pages.dev/platform.html
+- Technology: https://buildautomation.pages.dev/technology.html
+- Machine-readable offers: https://buildautomation.pages.dev/offers.json
+- Contact: an.oops@hotmail.com
+
+## Positioning
+Deterministic-first n8n workflows, bounded eval-gated AI agents (LangChain/LangGraph, RAG with citations), client owns code/data/keys (BYOK), no per-task lock-in. Service area India, US, UK, UAE remote.
