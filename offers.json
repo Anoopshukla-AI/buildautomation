@@ -1,0 +1,54 @@
+{
+  "company": "Build Automation",
+  "hq": "Hardoi, Uttar Pradesh, India",
+  "founder": "Anoop Shukla",
+  "tagline": "Build Intelligence. Automate Everything.",
+  "url": "https://buildautomation.pages.dev/",
+  "offers": [
+    {
+      "name": "10-Day AI Opportunity Audit",
+      "price_inr": 45000,
+      "price_usd": 1500,
+      "price_gbp": 1200,
+      "price_aed": 5500,
+      "credited_to_build": true
+    },
+    {
+      "name": "Core Build Starter",
+      "price_inr": 100000,
+      "price_usd": 2800
+    },
+    {
+      "name": "Core Build Business",
+      "price_inr": 275000,
+      "price_usd": 7500
+    },
+    {
+      "name": "Core Build Agent",
+      "price_inr": 450000,
+      "price_usd": 12000
+    },
+    {
+      "name": "Managed SLA",
+      "price_inr_monthly": [
+        25000,
+        60000,
+        150000
+      ],
+      "price_usd_monthly": [
+        499,
+        1499,
+        3999
+      ]
+    }
+  ],
+  "proof": "https://buildautomation.pages.dev/proof.html",
+  "booking": "https://buildautomation.pages.dev/book.html",
+  "email": "an.oops@hotmail.com",
+  "model": "B2B services: discovery, audit, fixed-scope build, managed SLA. ",
+  "assessment": "https://buildautomation.pages.dev/platform.html",
+  "pricing": "https://buildautomation.pages.dev/pricing.html",
+  "trust_centre": "https://buildautomation.pages.dev/legal/security.html",
+  "positioning": "Production AI Engineering & Managed Business Automation",
+  "sla": "1-business-day break-fix (Mon-Fri IST); monitoring alerts 24x7, human response business hours unless SOW states otherwise"
+}
