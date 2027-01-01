@@ -278,3 +278,112 @@ input,select,textarea{border-color:#3a3936}
 .timeline li.hot:before{background:var(--red)}
 ::-webkit-scrollbar-track{background:#131312}::-webkit-scrollbar-thumb{background:#45433e;border-color:#131312}
 .giant{-webkit-text-stroke-color:#3a3936}
+
+/* v11 enterprise: deep navy/charcoal, white surfaces, restrained electric blue.
+   Red retained ONLY as incident signal. Sentence-case headings. */
+:root{--bg:#071423;--surface:#0b1d33;--surface2:#10263f;--line:#1e3550;--text:#f2f6fc;--muted:#a9bcd3;--dim:#8499b3;
+--red:#ff6b4a;--blue:#3b82f6;--green:#34c98e;--amber:#e8b34b}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg)}
+header{background:rgba(7,20,35,.9)}
+.logo{text-transform:none;letter-spacing:-.02em}.logo b{color:var(--blue)}
+.nav nav{text-transform:none;letter-spacing:0;font-size:14.5px;gap:20px}
+h1,h2{font-family:Inter,system-ui,sans-serif;text-transform:none;font-weight:800;letter-spacing:-.035em;line-height:1.04}
+h1{font-size:clamp(38px,4.6vw,62px)}h1 em{color:var(--text);text-decoration-color:var(--blue)}
+h1 .outline{-webkit-text-stroke:1.5px #5b7ba3}
+.btn{background:var(--blue);color:#fff;border-color:var(--blue);border-radius:8px}
+.btn:hover{background:#2f6fd6;border-color:#2f6fd6}
+.btn.ghost{background:transparent;color:var(--text);border-color:#33506f}
+.btn.ghost:hover{border-color:var(--blue)}
+.eyebrow{color:#7fb0f0;letter-spacing:.1em}.eyebrow b{color:var(--blue)}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline-color:var(--blue)}
+section.light{background:#f6f8fb;color:#0b1d33;border-bottom-color:#dbe4ef}
+section.light .muted{color:#45566b}section.light .eyebrow{color:#2563eb}
+section.light .card{background:#fff;border-color:#dbe4ef}
+section.light .cards{background:#dbe4ef;border-color:#dbe4ef}
+section.light .card .no{color:#2563eb}
+section.light .procurement{border-color:#b9c9dc}section.light .procurement p{color:#45566b}section.light .procurement b{color:#0b1d33}
+section.light .btn.ghost{color:#0b1d33;border-color:#b9c9dc}
+section.light .answer{background:#fff;color:#45566b;border-left-color:var(--blue)}
+section.light .answer b{color:#0b1d33}
+section.light ul.tick li:before{color:#12805c}
+.arch{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.arch-node{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:10px;padding:18px;position:relative}
+.arch-node b{display:block;font-size:16px}.arch-node span{color:var(--muted);font-size:13.5px}
+.arch-hero{margin:0 0 16px}
+.card{border-radius:10px}.panel{border-radius:12px}
+.agent-tabs button[aria-selected="true"],.chips button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.steps-bar span{background:var(--blue)}input[type=range]{accent-color:var(--blue)}
+.proof strong i,.proof .go:after,.card .no{color:#7fb0f0}
+.answer{border-left-color:var(--blue)}
+.incident,.log,.simlog,.node,input,select,textarea,.panel input,.panel select{background:#0a1a2c}
+.foot5{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
+footer{background:#050f1a}
+@media(max-width:900px){.arch{grid-template-columns:1fr 1fr}.foot5{grid-template-columns:1fr 1fr}.nav nav{font-size:13px}}
+@media(max-width:560px){.arch{grid-template-columns:1fr}}
+.hero .btn.ghost{display:inline-flex!important}
+.hero .btn.ghost{position:static;font-size:15.5px;letter-spacing:normal;-webkit-text-stroke:0;color:var(--text);width:auto;height:auto}
+
+/* v12 harsh anti-AI colour fix.
+   v11 regressed to navy #071423 + electric blue #3b82f6 + rounded cards:
+   the default AI-SaaS palette, identical to every AI agency template.
+   v12: warm graphite + ivory paper (ownable, v10-proven), ember ONLY as
+   incident signal, ivory/black CTA, sharp corners, editorial rows not
+   floating cards. Contrast on #111110: text 16.4:1, muted 8.9:1,
+   dim 6.2:1, ember 6.5:1. On ivory #f4f1ea: ink 15.8:1, muted 7.4:1. */
+:root{--bg:#111110;--surface:#1a1a18;--surface2:#21211e;--line:#2e2d2a;--text:#f4f1ea;--muted:#b9b4aa;--dim:#9c968b;
+--red:#ff6b4a;--blue:#f4f1ea;--green:#58c98b;--amber:#e8b34b}
+body{background:var(--bg);color:var(--text)}
+header{background:rgba(17,17,16,.9);border-bottom-color:var(--line)}
+.logo b{color:var(--red)}
+::selection{background:#f4f1ea;color:#111110}
+:focus-visible{outline-color:var(--amber)}
+.eyebrow{color:var(--muted);letter-spacing:.1em}
+.eyebrow b{color:var(--red)}
+h1 em{color:var(--text);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:5px;text-underline-offset:9px}
+h1 .outline{-webkit-text-stroke:1.5px #8f8a80}
+/* CTA ivory/black — blue button was the loudest template tell */
+.btn{background:#f4f1ea;color:#111110;border-color:#f4f1ea;border-radius:4px}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.ghost{background:transparent;color:var(--text);border-color:#45433e}
+.btn.ghost:hover{border-color:var(--text)}
+/* light sections: warm ivory paper, not blue-white */
+section.light{background:#f4f1ea;color:#171713;border-bottom-color:#ddd6c8}
+section.light .muted{color:#55524a}
+section.light .eyebrow{color:#8a8578}
+section.light .card{background:#fbf9f4;border-color:#ddd6c8}
+section.light .cards{background:#ddd6c8;border-color:#ddd6c8}
+section.light .card .no{color:#b83a26}
+section.light .procurement{border-color:#c9c2b2}
+section.light .procurement p{color:#55524a}
+section.light .procurement b{color:#171713}
+section.light .btn{background:#171713;color:#f4f1ea;border-color:#171713}
+section.light .btn:hover{background:#000}
+section.light .btn.ghost{background:transparent;color:#171713;border-color:#b5ae9d}
+section.light .btn.ghost:hover{border-color:#171713}
+section.light .answer{background:#fbf9f4;color:#55524a;border-left-color:var(--red)}
+section.light .answer b{color:#171713}
+section.light ul.tick li:before{color:#2e7d54}
+section.light .faq details{background:#fbf9f4;border-color:#ddd6c8}
+section.light .faq p{color:#55524a}
+/* architecture: editorial numbered rows, not 6 floating blue-top cards */
+.arch{grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);counter-reset:arch}
+.arch-node{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 18px 16px 52px;position:relative}
+.arch-node:nth-child(odd){border-right:1px solid var(--line)}
+.arch-node:nth-last-child(-n+2){border-bottom:0}
+.arch-node:before{counter-increment:arch;content:counter(arch,decimal-leading-zero);position:absolute;left:16px;top:18px;font:700 12px "JetBrains Mono",monospace;color:var(--red)}
+.arch-node span{color:var(--muted)}
+/* sharp corners everywhere; no pill/rounded template geometry */
+.card,.panel,.receipt,.faq details,.proof a,.proof div{border-radius:0}
+.agent-tabs button,.chips button{border-radius:4px;border-color:#45433e}
+.agent-tabs button[aria-selected="true"],.chips button[aria-pressed="true"]{background:#f4f1ea;border-color:#f4f1ea;color:#111110}
+.steps-bar{background:var(--surface2);border-radius:0}
+.steps-bar span{background:var(--red)}
+input[type=range]{accent-color:#f4f1ea}
+.proof strong i,.proof .go:after,.card .no{color:var(--red)}
+.answer{border-left-color:var(--red)}
+.incident,.log,.simlog,.node,input,select,textarea,.panel input,.panel select{background:#161615;border-color:var(--line)}
+input,select,textarea{border-color:#3a3936}
+footer{background:#0c0c0b}
+.facecard img{border-color:#3a3936}
+@media(max-width:560px){.arch{grid-template-columns:1fr}.arch-node:nth-child(odd){border-right:0}.arch-node:nth-last-child(-n+2){border-bottom:1px solid var(--line)}.arch-node:last-child{border-bottom:0}}

@@ -1,27 +1,18 @@
 # Build Automation
-> Production AI engineering & managed automation studio. HQ Hardoi, Uttar Pradesh, India. Founded by Anoop Shukla. Tagline: Build Intelligence. Automate Everything.
-
-## Offers
-- 10-Day AI Opportunity Audit: ₹45,000 / $1,500 / £1,200 / AED 5,500, 100% credited to build. https://buildautomation.pages.dev/book.html
-- Core Build: Starter ₹1,00,000/$2,800; Business ₹2,75,000/$7,500; Agent ₹4,50,000/$12,000
-- Managed SLA: ₹25K/$499, ₹60K/$1,499, ₹1.5L/$3,999 per month, 1-business-day break-fix
-- Engagement: B2B only — discovery call, fixed-scope audit, statement of work, staged milestone payments, client-owned cloud/accounts/keys.
-
-## Proof (reference builds, measured)
-- IT Operations Assistant: 25/25 eval cases. Lead Agent: 57/57 tests. Production Failure Audit Ep.02: 10/10 fresh-import test.
-- No named paying clients claimed yet.
-
-## Pages
-- Services: https://buildautomation.pages.dev/services.html
-- ROI estimator: https://buildautomation.pages.dev/platform.html
-- Technology: https://buildautomation.pages.dev/technology.html
-- Machine-readable offers: https://buildautomation.pages.dev/offers.json
-- Contact: an.oops@hotmail.com
-
+> AI Engineering & Business Automation Company. Build Intelligence. Automate Everything.
+> HQ Hardoi, Uttar Pradesh, India. Founder Anoop Shukla. Primary market India; remote USA, UK, UAE.
+> Model: Audit -> Build -> Run. Reliability-first: deterministic workflows, bounded agents, human approval, eval gates, BYOK client ownership.
 ## Key pages
-- Free assessment (BAIP): https://buildautomation.pages.dev/platform.html
-- Pricing (India INR / international USD): https://buildautomation.pages.dev/pricing.html
-- Engineering proof (tested prototypes, labelled): https://buildautomation.pages.dev/proof.html
-- Trust centre: https://buildautomation.pages.dev/legal/security.html
+- Home: https://buildautomation.pages.dev/
+- Free assessment (BAIP, 11 steps): https://buildautomation.pages.dev/platform.html
+- Solutions: https://buildautomation.pages.dev/solutions.html
+- Industries: https://buildautomation.pages.dev/industries.html
+- Engineering proof: https://buildautomation.pages.dev/proof.html
+- Pricing: https://buildautomation.pages.dev/pricing.html
+- Trust centre: https://buildautomation.pages.dev/trust.html
+- About: https://buildautomation.pages.dev/about.html
+- Book audit: https://buildautomation.pages.dev/book.html
 - Machine-readable offers: https://buildautomation.pages.dev/offers.json
-Positioning: Production AI Engineering & Managed Business Automation. When automation fails, we get paged before your customers do. Model: Audit. Build. Run.
+## Pricing (proposals, confirm in SOW)
+- 10-Day AI Opportunity Audit: INR 45,000 / USD 1,500 / GBP 1,200 / AED 5,500, credited to build
+- Core Build: USD 2,800-12,000; Managed SLA: USD 499-3,999/month, 1-business-day break-fix
